@@ -10,7 +10,7 @@ A hands-on WSQ course for HR professionals, recruiters and hiring managers on us
 | Duration | 1 day, 8 hours (9:30am-6:30pm) |
 | TSC | Interviewing (`RET-PMD-4003-1.1`) |
 | Registration | **[View course details and register](https://www.tertiarycourses.com.sg/wsq-microsoft-copilot-for-hr-recruitment.html)** |
-| Funding | Up to 90% WSQ course fee funding for eligible Singaporeans/PRs and companies (70-90% by eligibility), valid for classes completed by 28 Nov 2026. Eligibility and terms apply - see the course page. |
+| Funding | Up to 70% WSQ course fee funding for eligible learners (50% baseline for Singapore Citizens/PRs aged 21+; 70% for Singapore Citizens aged 40+ under MCES or SME-sponsored learners); current funding validity ends 28 Nov 2026. Eligibility and terms apply - see the course page. |
 
 ![Courseware cover - Microsoft Copilot for HR Recruitment v7.0](screenshot.png)
 
